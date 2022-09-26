@@ -5,11 +5,13 @@
 #### Computing Systems
 * Found sensors to use for the semester
 * Continued working on code structure for FSM
+* Contacted about internet in ELL
 
 #### Power Systems
 * Still Dual-Propulsion system, need to figure out new battery configuration
-* 
+* Logistics
 
 #### User Interfaces
-* Update 1
-* Update 2
+* Widgets updated into correct positions, still more work on size and etc.
+* Icons for FSM started, began adding into GUI
+* GitHub actions setup 
