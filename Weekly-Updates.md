@@ -15,3 +15,21 @@
 * Widgets updated into correct positions, still more work on size and etc.
 * Icons for FSM started, began adding into GUI
 * GitHub actions setup 
+
+## October 3 - October 17
+
+#### Computing Systems
+
+
+#### Power Systems
+* Calculate number of batteries needed for two motors
+* Plan battery management system 
+* Plan to order necessary parts
+
+
+#### User Interfaces
+* Finished battery page
+* Updated GUI main page, changed to use grids
+* Completed sensor research task
+* Finished initial design of FSM
+
