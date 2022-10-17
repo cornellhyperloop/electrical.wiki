@@ -33,3 +33,15 @@
 * Completed sensor research task
 * Finished initial design of FSM
 
+
+## October 17 - October 31
+
+#### Computing Systems
+
+
+#### Power Systems
+
+
+#### User Interfaces
+
+
