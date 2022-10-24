@@ -19,7 +19,8 @@
 ## October 3 - October 17
 
 #### Computing Systems
-
+* Began implementing sensor readings into FSM code
+* Wrote/updated documentation on sensors
 
 #### Power Systems
 * Calculate number of batteries needed for two motors
