@@ -43,7 +43,8 @@
 * Inductive proximity sensor research mainly completed
 
 #### Power Systems
-* Began working on assembling BMS and charger
+* Began working on assembling BMS
+* Started assembling the BMS, figured out connections for current sensor and CANdapter
 
 #### User Interfaces
 * Added Hyperloop logo to website
