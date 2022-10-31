@@ -38,16 +38,18 @@
 ## October 17 - October 31
 
 #### Computing Systems
+* Onboarding project - assemble circuit and code Arduino 
 * Build successful test circuits for most sensors
 * Integrated various sensors readings into FSM code
 * Inductive proximity sensor research mainly completed
 
 #### Power Systems
+* Onboarding project - Schematic design
 * Began working on assembling BMS
-* Figured out connections for current sensor and CANdapter
+* Started assembling the BMS, figured out connections for current sensor and CANdapter
 
 #### User Interfaces
+* Onboarding project - Data scheme for transferring from Arduino to GUI
 * Added Hyperloop logo to website
 * Added consistency to fonts
 * FSM page completed
-
