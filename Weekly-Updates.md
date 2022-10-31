@@ -38,11 +38,15 @@
 ## October 17 - October 31
 
 #### Computing Systems
-
+* Build successful test circuits for most sensors
+* Integrated various sensors readings into FSM code
+* Inductive proximity sensor research mainly completed
 
 #### Power Systems
-
+* Began working on assembling BMS and charger
 
 #### User Interfaces
-
+* Added Hyperloop logo to website
+* Added consistency to fonts
+* FSM page completed
 
