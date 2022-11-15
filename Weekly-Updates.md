@@ -74,9 +74,9 @@
 * Integration of serial data reading into the FSM
 * Debug accelerator circuit
 
-#### Power System
+#### Power Systems
 * Contacted manufacturer about the missing pieces, waiting for a response
 
-#### User Interface
+#### User Interfaces
 * Agile/DevOps onboarding workshop
 * Moved hardcoded styles to CSS files
