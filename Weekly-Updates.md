@@ -68,3 +68,15 @@
 * Swapped to grid layouts and fixed widgets not updating
 * Completed work on home page
 
+## November 7 - November 15
+
+#### Computing Systems
+* Integration of serial data reading into the FSM
+* Debug accelerator circuit
+
+#### Power System
+* Contacted manufacturer about the missing pieces, waiting for a response
+
+#### User Interface
+* Agile/DevOps onboarding workshop
+* Moved hardcoded styles to CSS files
