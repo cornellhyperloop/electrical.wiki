@@ -80,3 +80,19 @@
 #### User Interfaces
 * Agile/DevOps onboarding workshop
 * Moved hardcoded styles to CSS files
+
+## November 21 - November 28
+
+#### GUI
+* Improved readability
+* Sensor data reading from JSON format completed
+
+#### Computing Systems
+* Finished diagram
+* Working on GCM
+
+#### Power Systems
+* Looked up battery pack to power motors
+* Looking for something to power electromagnets
+* Contacting with company volvalelectrics
+
