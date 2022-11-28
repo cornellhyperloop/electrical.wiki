@@ -83,10 +83,6 @@
 
 ## November 21 - November 28
 
-#### GUI
-* Improved readability
-* Sensor data reading from JSON format completed
-
 #### Computing Systems
 * Finished diagram
 * Working on GCM
@@ -95,4 +91,9 @@
 * Looked up battery pack to power motors
 * Looking for something to power electromagnets
 * Contacting with company volvalelectrics
+
+#### User Interfaces
+* Improved readability
+* Sensor data reading from JSON format completed
+
 
